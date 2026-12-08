@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balloon Defense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU INICIAL -->
+    <div id="mainMenu" class="overlay">
+        <div class="menu-box">
+            <h1>🎈 BALLOON DEFENSE</h1>
+            <p>Prepare suas defesas!</p>
+            <button id="playBtn">▶ JOGAR</button>
+            <p class="version">Versão 2.0</p>
+        </div>
+    </div>
+
+    <!-- JOGO -->
+    <main id="gameScreen" class="hidden">
+
+        <header>
+            <h1>🎈 Balloon Defense</h1>
+
+            <div id="ui">
+                <div>❤️ Vidas: <b id="lives">20</b></div>
+                <div>💰 Dinheiro: <b id="money">250</b></div>
+                <div>🌊 Onda: <b id="wave">1</b></div>
+            </div>
+        </header>
+
+        <!-- LOJA -->
+        <section id="shop">
+            <button class="tower-btn" data-tower="basic">
+                🔵 Básica
+                <small>$50</small>
+            </button>
+
+            <button class="tower-btn" data-tower="sniper">
+                🎯 Atirador
+                <small>$120</small>
+            </button>
+
+            <button class="tower-btn" data-tower="ice">
+                ❄️ Gelo
+                <small>$100</small>
+            </button>
+
+            <button class="tower-btn" data-tower="cannon">
+                💣 Canhão
+                <small>$180</small>
+            </button>
+        </section>
+
+        <!-- MAPA -->
+        <div id="canvasContainer">
+            <canvas id="game" width="900" height="600"></canvas>
+        </div>
+
+        <!-- CONTROLES -->
+        <section id="controls">
+            <button id="startBtn">▶ Próxima onda</button>
+            <button id="pauseBtn">⏸ Pausar</button>
+            <button id="speedBtn">⏩ Velocidade: 1x</button>
+            <button id="cancelBtn">✖ Cancelar construção</button>
+     <button id="restartBtn">🔄 Reiniciar</button>
+          </section>
+
+        <!-- PAINEL DA TORRE -->
+        <section id="towerPanel" class="hidden">
+            <h2 id="towerName">Torre selecionada</h2>
+
+            <div id="towerInfo"></div>
+
+            <div class="tower-actions">
+                <button id="upgradeBtn">⬆ Melhorar</button>
+                <button id="sellBtn">💰 Vender</button>
+            </div>
+        </section>
+
+        <p id="message">Escolha uma torre para começar!</p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
